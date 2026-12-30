@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # RookVPN leak test helper — checks public IP via RookCheck API.
-# WebRTC/DNS/IPv6 tests require a browser: https://rookvpn.com/check/vpn-leak-test
+# WebRTC/DNS/IPv6 tests require a browser: https://rookvpn.com/check/
 set -euo pipefail
 
 API_BASE="${ROOKCHECK_API:-https://rookvpn.com/check/api}"
@@ -44,5 +44,5 @@ echo "   https://rookvpn.com/check/vpn-leak-test/webrtc"
 echo "   https://rookvpn.com/check/vpn-leak-test/dns"
 echo "   https://rookvpn.com/check/vpn-leak-test/ipv6"
 echo ""
-echo "Hosted tool: https://rookvpn.com/check/vpn-leak-test"
+echo "Hosted tool: https://rookvpn.com/check/"
 echo "Docs:        https://rookvpn.com/docs/vpn-leak-testing-guide"
